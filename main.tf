@@ -1,11 +1,11 @@
 provider "aws" {
   region = "us-east-1"
-  profile = "Sam"
+  profile = "default"  # Update with your AWS profile name
 }
 
 resource "aws_key_pair" "deployer" {
   key_name   = "terraform-key"
-  public_key = file("C:/Users/samue/.ssh/id_rsa.pub")   
+  public_key = file("~/.ssh/id_rsa.pub")  # Update with your SSH key path   
 }
 
 resource "aws_security_group" "web_sg" {

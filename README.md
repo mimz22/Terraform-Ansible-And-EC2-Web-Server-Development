@@ -82,7 +82,7 @@ Open browser: `http://<EC2_PUBLIC_IP>`
 
 ### AWS Provider
 - Region: `us-east-1`
-- Profile: `Sam` (update in `main.tf`)
+- Profile: `default` (update in `main.tf`)
 
 ### Security Group Rules
 - Inbound: SSH (22), HTTP (80)
